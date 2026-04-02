@@ -5,11 +5,10 @@
   "type": "module",
   "scripts": {
     "test": "NODE_ENV=test node --test test/**/*.test.js",
-    "demo": "PORT=3001 node demo/app.js",
-    "postinstall": "cd demo && npx bower@1.8.14 install -q"
+    "demo": "npx -y serve@14.2.4 . -l ${PORT:-3917}",
+    "postinstall": "npx bower@1.8.14 install -q"
   },
   "devDependencies": {
-    "express": "^5.1.0",
     "puppeteer": "^23.9.0"
   },
   "engines": {

@@ -1,6 +1,6 @@
 {
-  "name": "my-element-demo",
-  "description": "Demo for my-element",
+  "name": "my-element",
+  "description": "Dependencies for my-element",
   "private": true,
   "dependencies": {
     "polymer": "1.11.3",
